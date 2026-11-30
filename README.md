@@ -1,6 +1,6 @@
 # ☁️ CloudLearn – Cloud Learning Platform
 
-**Learn Today. Deploy Tomorrow.**
+**Learn Today And Deploy Tomorrow.**
 
 CloudLearn is a simple, modern, and beginner-friendly cloud learning website designed to help learners explore cloud computing, AWS, Linux, Docker, DevOps, and Cloud Security.
 
